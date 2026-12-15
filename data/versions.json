@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:31:16.053438+00:00",
+  "updated_at": "2026-12-15T13:32:27.138963+00:00",
   "user": {
     "login": "furkanndev",
     "public_repos": 22,
@@ -19,12 +19,12 @@
     "KeyStone": {
       "repo": "KeyStone",
       "has_release": true,
-      "latest_version": "v3.2.6",
-      "release_name": "v3.2.6",
-      "release_url": "https://github.com/furkanndev/KeyStone/releases/tag/v3.2.6",
-      "download_url": "https://github.com/furkanndev/KeyStone/releases/download/v3.2.6/keystone-linux-x64",
+      "latest_version": "v3.2.7",
+      "release_name": "v3.2.7",
+      "release_url": "https://github.com/furkanndev/KeyStone/releases/tag/v3.2.7",
+      "download_url": "https://github.com/furkanndev/KeyStone/releases/download/v3.2.7/keystone-linux-x64",
       "asset_name": "keystone-linux-x64",
-      "published_at": "2026-12-14T13:31:25Z"
+      "published_at": "2026-12-14T20:25:25Z"
     },
     "Social-Saver": {
       "repo": "Social-Saver",
