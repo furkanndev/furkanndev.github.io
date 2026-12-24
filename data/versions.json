@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:00:17.920165+00:00",
+  "updated_at": "2026-12-24T23:49:39.144481+00:00",
   "user": {
     "login": "furkanndev",
     "public_repos": 22,
@@ -9,12 +9,12 @@
     "AuraPDF": {
       "repo": "AuraPDF",
       "has_release": true,
-      "latest_version": "Pro-v2.3.4",
-      "release_name": "AuraPDF Pro v2.3.4",
-      "release_url": "https://github.com/furkanndev/AuraPDF/releases/tag/Pro-v2.3.4",
-      "download_url": "https://github.com/furkanndev/AuraPDF/releases/download/Pro-v2.3.4/AuraPDF_Pro.v2.3.4.exe",
-      "asset_name": "AuraPDF_Pro.v2.3.4.exe",
-      "published_at": "2026-12-23T23:03:26Z"
+      "latest_version": "Pro-v2.4.0",
+      "release_name": "AuraPDF Pro v2.4.0",
+      "release_url": "https://github.com/furkanndev/AuraPDF/releases/tag/Pro-v2.4.0",
+      "download_url": "https://github.com/furkanndev/AuraPDF/releases/download/Pro-v2.4.0/AuraPDF_Pro.v2.4.0.exe",
+      "asset_name": "AuraPDF_Pro.v2.4.0.exe",
+      "published_at": "2026-12-24T19:45:54Z"
     },
     "KeyStone": {
       "repo": "KeyStone",
